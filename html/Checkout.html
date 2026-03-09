@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout | ShopWithZubby</title>
+
+  <link rel="stylesheet" href="/CSS/style.css">
+  <link rel="stylesheet" href="/CSS/checkout.css">
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">ShopWithZubby</a></h1>
+
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="products.html">Products</a> |
+      <a href="cart.html">Cart</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <hr />
+  </header>
+
+  <main>
+    <div class="checkout-wrap">
+
+      <section class="checkout-card">
+        <div class="page-title">
+          <h2>Checkout</h2>
+          <p>Complete your order details</p>
+        </div>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Customer Details</legend>
+
+            <div class="form-row">
+              <div>
+                <label for="fullname">Full Name</label>
+                <input id="fullname" name="fullname" type="text" placeholder="Enter your full name" required />
+              </div>
+
+              <div>
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="+234..." required />
+              </div>
+            </div>
+
+            <div class="form-row one">
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Delivery Address</legend>
+
+            <div class="form-row one">
+              <div>
+                <label for="address">Address</label>
+                <input id="address" name="address" type="text" placeholder="Street address" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" placeholder="City" required />
+              </div>
+
+              <div>
+                <label for="state">State</label>
+                <input id="state" name="state" type="text" placeholder="State" required />
+              </div>
+            </div>
+
+            <div class="form-row one">
+              <div>
+                <label for="note">Delivery Note (optional)</label>
+                <textarea id="note" name="note" placeholder="Any extra delivery instruction?"></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Payment</legend>
+
+            <div class="pay-row">
+              <div>
+                <label for="payment">Payment Method</label>
+                <select id="payment" name="payment">
+                  <option value="card">Card</option>
+                  <option value="transfer">Bank Transfer</option>
+                  <option value="cod">Cash on Delivery</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="currency">Currency</label>
+                <select id="currency" name="currency">
+                  <option value="ngn">NGN (₦)</option>
+                  <option value="usd">USD ($)</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="btn-row">
+            <button class="btn btn-primary" type="submit">Place Order</button>
+            <a class="btn btn-ghost" href="cart.html">Back to Cart</a>
+          </div>
+        </form>
+      </section>
+
+      <aside class="checkout-card">
+        <div class="summary-title">Order Summary</div>
+
+        <div class="summary-box">
+          <div class="summary-item">
+            <span>Loyal X Phone</span>
+            <strong>₦ 450,000</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Pulse Wireless</span>
+            <strong>₦ 65,000</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Delivery</span>
+            <strong>₦ 0</strong>
+          </div>
+
+          <div class="summary-item">
+            <span>Total</span>
+            <strong>₦ 515,000</strong>
+          </div>
+
+          <div class="secure-note">
+            Your information is protected. Payments will be added later with JavaScript / backend.
+          </div>
+        </div>
+
+        <div class="btn-row" style="margin-top:14px;">
+          <a class="btn btn-ghost" href="products.html">Continue Shopping</a>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    <hr />
+    <p>© 2026 ShopWithZubby. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,218 @@
+main{
+  max-width:1100px;
+  margin:0 auto;
+  padding:26px 16px 70px;
+}
+
+.checkout-wrap{
+  display:grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap:18px;
+  margin-top:18px;
+}
+
+.checkout-card{
+  position:relative;
+  overflow:hidden;
+  padding:26px;
+  border-radius:22px;
+  background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.06));
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow: 0 30px 80px rgba(0,0,0,.45);
+  backdrop-filter: blur(14px);
+}
+
+.checkout-card::before{
+  content:"";
+  position:absolute;
+  inset:-2px;
+  background:
+    radial-gradient(600px 220px at 15% 0%, rgba(34,211,238,.16), transparent 60%),
+    radial-gradient(700px 260px at 85% 100%, rgba(124,58,237,.16), transparent 62%);
+  pointer-events:none;
+}
+
+.checkout-card > *{ position:relative; }
+
+.page-title{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:14px;
+}
+
+.page-title h2{
+  font-size:40px;
+  line-height:1.1;
+  color:transparent;
+  background: linear-gradient(90deg, #ffffff, rgba(34,211,238,.98), rgba(124,58,237,.98), rgba(244,114,182,.92));
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+
+.page-title p{
+  color: rgba(236,243,255,.72);
+  font-size: 13px;
+}
+
+fieldset{
+  border:1px solid rgba(255,255,255,.14);
+  background: rgba(6,10,26,.22);
+  border-radius:18px;
+  padding:16px;
+  margin:14px 0;
+}
+
+legend{
+  padding:0 10px;
+  color: rgba(236,243,255,.88);
+  font-weight:900;
+  letter-spacing:.2px;
+}
+
+.form-row{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+  margin-top:12px;
+}
+
+.form-row.one{
+  grid-template-columns: 1fr;
+}
+
+label{
+  display:block;
+  font-size:13px;
+  color: rgba(236,243,255,.80);
+  margin-bottom:6px;
+}
+
+input, select, textarea{
+  width:100%;
+  padding:12px 12px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.16);
+  background: rgba(6,10,26,.45);
+  color: rgba(236,243,255,.95);
+  outline:none;
+  transition: border-color .2s ease, transform .2s ease, background .2s ease;
+}
+
+textarea{
+  resize: vertical;
+  min-height: 110px;
+}
+
+input::placeholder, textarea::placeholder{
+  color: rgba(236,243,255,.55);
+}
+
+input:focus, select:focus, textarea:focus{
+  border-color: rgba(34,211,238,.55);
+  background: rgba(6,10,26,.55);
+  transform: translateY(-1px);
+}
+
+.pay-row{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+  margin-top:12px;
+}
+
+.summary-title{
+  font-size:18px;
+  font-weight:900;
+  color: rgba(236,243,255,.92);
+  margin-bottom:10px;
+}
+
+.summary-box{
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.05);
+  padding:16px;
+}
+
+.summary-item{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:10px 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+  color: rgba(236,243,255,.85);
+}
+
+.summary-item:last-child{
+  border-bottom:0;
+}
+
+.summary-item strong{
+  color:#ffffff;
+}
+
+.secure-note{
+  margin-top:10px;
+  color: rgba(236,243,255,.65);
+  font-size: 12px;
+}
+
+.btn-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:14px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:12px 16px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,.18);
+  font-weight:900;
+  letter-spacing:.2px;
+  cursor:pointer;
+  text-decoration:none;
+  transition: transform .2s ease, filter .2s ease, background .2s ease;
+}
+
+.btn-primary{
+  background: linear-gradient(135deg, rgba(34,211,238,.95), rgba(124,58,237,.95));
+  color:#0b1024;
+  box-shadow: 0 16px 45px rgba(124,58,237,.22);
+}
+
+.btn-primary:hover{
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.btn-ghost{
+  background: rgba(255,255,255,.06);
+  color: rgba(236,243,255,.92);
+}
+
+.btn-ghost:hover{
+  transform: translateY(-2px);
+  background: rgba(255,255,255,.09);
+}
+
+@media (max-width: 980px){
+  .checkout-wrap{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px){
+  .page-title{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .page-title h2{ font-size:32px; }
+  .form-row, .pay-row{ grid-template-columns: 1fr; }
+}
